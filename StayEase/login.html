@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My profile | StayEase</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="header">
+    <a class="logo" href="index.html">StayEase</a>
+    <button class="menu-button" onclick="toggleMenu()">Menu</button>
+    <div class="menu" id="menu">
+    <a href="index.html">Home</a>
+    <a href="rooms.html">Rooms</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="about.html">About us</a>
+    <a href="contact.html">Contact us</a>
+    <a href="login.html">My profile</a>
+    <a class="button" href="booking.html">Book now</a>
+    </div>
+  </div>
+
+  <div class="content">
+    <h1>My profile</h1>
+    <form class="form">
+      <label>Your name</label>
+      <input type="text" id="loginName">
+      <label>Password</label>
+      <input type="password" id="loginPassword">
+      <button type="button" class="button" onclick="logIn()">Log in</button>
+      <p class="message" id="loginMessage">This is a demo. Type any name and password.</p>
+    </form>
+  </div>
+
+  <div class="footer">
+    <p>StayEase Hotel, Street 2004, Phnum penh | +096676767 | stayease@gmail.com</p>
+    <p><a href="gallery.html">Gallery</a> | <a href="index.html#services">Services</a> | <a href="about.html#partners">Partners</a> | <a href="about.html">About us</a> | <a href="reviews.html">Reviews</a> | <a href="contact.html">Contact us</a></p>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

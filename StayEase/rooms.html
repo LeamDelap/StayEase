@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rooms | StayEase</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="header">
+    <a class="logo" href="index.html">StayEase</a>
+    <button class="menu-button" onclick="toggleMenu()">Menu</button>
+    <div class="menu" id="menu">
+    <a href="index.html">Home</a>
+    <a href="rooms.html">Rooms</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="about.html">About us</a>
+    <a href="contact.html">Contact us</a>
+    <a href="login.html">My profile</a>
+    <a class="button" href="booking.html">Book now</a>
+    </div>
+  </div>
+
+  <div class="content">
+    <h1>Rooms</h1>
+    <p>
+      Show rooms for
+      <select id="guestFilter">
+        <option value="0">Any number of guests</option>
+        <option value="3">3 or more guests</option>
+      </select>
+      <button class="button" onclick="filterRooms()">Filter</button>
+    </p>
+    <div class="cards">
+    <div class="card room" id="standard" guests="2">
+      <img src="https://images.unsplash.com/photo-1702255489644-392758161f1f?auto=format&fit=crop&w=800&q=70" alt="Standard room">
+      <h3>Standard room</h3>
+      <p>Rating: 4.3 stars | Up to 2 guests</p>
+      <p>A calm room with a comfortable bed, a chair and a bright window.</p>
+      <p class="price">$45 per night</p>
+      <p>5 rooms left (sample)</p>
+      <a href="room-details.html#standard">View details</a>
+      <a class="button" href="booking.html">Book now</a>
+    </div>
+    <div class="card room" id="deluxe" guests="2">
+      <img src="https://images.unsplash.com/photo-1631049421450-348ccd7f8949?auto=format&fit=crop&w=800&q=70" alt="Deluxe room">
+      <h3>Deluxe room</h3>
+      <p>Rating: 4.7 stars | Up to 2 guests</p>
+      <p>A larger room with a wide bed and extra comfort.</p>
+      <p class="price">$85 per night</p>
+      <p>2 rooms left (sample)</p>
+      <a href="room-details.html#deluxe">View details</a>
+      <a class="button" href="booking.html">Book now</a>
+    </div>
+    <div class="card room" id="family" guests="4">
+      <img src="https://images.unsplash.com/photo-1680210851458-b7dc5685e06e?auto=format&fit=crop&w=800&q=70" alt="Family suite">
+      <h3>Family suite</h3>
+      <p>Rating: 4.8 stars | Up to 4 guests</p>
+      <p>Two beds and a couch, for up to four guests.</p>
+      <p class="price">$140 per night</p>
+      <p>3 rooms left (sample)</p>
+      <a href="room-details.html#family">View details</a>
+      <a class="button" href="booking.html">Book now</a>
+    </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>StayEase Hotel, Street 2004, Phnum penh | +096676767 | stayease@gmail.com</p>
+    <p><a href="gallery.html">Gallery</a> | <a href="index.html#services">Services</a> | <a href="about.html#partners">Partners</a> | <a href="about.html">About us</a> | <a href="reviews.html">Reviews</a> | <a href="contact.html">Contact us</a></p>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
