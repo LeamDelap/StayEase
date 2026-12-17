@@ -1,29 +1,43 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About us | StayEase</title>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body data-page="about">
-  <header>
+<body>
+
+  <div class="header">
     <a class="logo" href="index.html">StayEase</a>
-    <button id="menuBtn" onclick="openMenu()" aria-label="Open menu" aria-expanded="false">&#9776;</button>
-    <nav id="menu"><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="gallery.html">Gallery</a><a href="reviews.html">Reviews and ratings</a><a href="about.html" aria-current="page">About us</a><a href="contact.html">Contact us</a><a href="login.html">My profile</a><a class="btn" href="booking.html">Book now</a></nav>
-  </header>
-  <main>
-<h1>About us</h1><img class="wide" src="https://images.unsplash.com/photo-1669980986101-a93853c9c5d9?auto=format&fit=crop&w=1200&q=70" alt="StayEase hotel building">
-<p>StayEase is a sample independent hotel with comfortable rooms, friendly staff and clear prices. We want guests to find what they need quickly and feel confident before they arrive.</p>
-<h2 id="partners">Partners</h2><p>Sample travel and transport partners will be listed here.</p>
-  <h2>Photo credits</h2><p>Sample photos from Unsplash by <a href="https://unsplash.com/photos/jDs2jL2NCx8">Nazanin</a>, <a href="https://unsplash.com/photos/T6WRDVQBn8M">Wes Hicks</a>, <a href="https://unsplash.com/photos/_Swg04CP0bU">Point3D Commercial Imaging Ltd.</a>, <a href="https://unsplash.com/photos/GmW4hfTX0ns">Juliana Morales Ramírez</a>, <a href="https://unsplash.com/photos/puGBv2fsl-c">Mateusz Zatorski</a>, <a href="https://unsplash.com/photos/aaxOG66ctCU">Alice Pasqual</a>.</p>
-  </main>
-  <footer>
-    <div><strong>StayEase Hotel</strong><br>123 Sample Street, Sample City<br>+000 12 345 678<br>hello@stayease.example</div>
-    <div><a href="gallery.html">Gallery</a><a href="index.html#services">Services</a><a href="about.html#partners">Partners</a></div>
-    <div><a href="about.html">About us</a><a href="reviews.html">Ratings and reviews</a><a href="contact.html">Contact us</a></div>
-  </footer>
+    <button class="menu-button" onclick="toggleMenu()">Menu</button>
+    <div class="menu" id="menu">
+    <a href="index.html">Home</a>
+    <a href="rooms.html">Rooms</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="about.html">About us</a>
+    <a href="contact.html">Contact us</a>
+    <a href="login.html">My profile</a>
+    <a class="button" href="booking.html">Book now</a>
+    </div>
+  </div>
+
+  <div class="content">
+    <h1>About us</h1>
+    <img class="wide-image" src="https://images.unsplash.com/photo-1669980986101-a93853c9c5d9?auto=format&fit=crop&w=800&q=70" alt="Hotel">
+    <p>StayEase is a sample hotel with comfortable rooms, friendly staff and clear prices.</p>
+    <h2 id="partners">Partners</h2>
+    <p>Sample travel and transport partners will be listed here.</p>
+    <h2>Photo credits</h2>
+    <p>Photos from Unsplash by Nazanin, Wes Hicks, Point3D Commercial Imaging Ltd., Juliana Morales Ramirez, Mateusz Zatorski and Alice Pasqual.</p>
+  </div>
+
+  <div class="footer">
+    <p>StayEase Hotel, Street 2004, Phnum penh | +096676767 | stayease@gmail.com</p>
+    <p><a href="gallery.html">Gallery</a> | <a href="index.html#services">Services</a> | <a href="about.html#partners">Partners</a> | <a href="about.html">About us</a> | <a href="reviews.html">Reviews</a> | <a href="contact.html">Contact us</a></p>
+  </div>
+
   <script src="js/script.js"></script>
 </body>
 </html>
