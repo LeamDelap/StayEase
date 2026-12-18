@@ -10,7 +10,6 @@
 
   <div class="header">
     <a class="logo" href="index.html">StayEase</a>
-    <button class="menu-button" onclick="toggleMenu()">Menu</button>
     <div class="menu" id="menu">
     <a href="index.html">Home</a>
     <a href="rooms.html">Rooms</a>
@@ -27,17 +26,26 @@
     <div class="hero">
       <div class="hero-text">
         <h1>A quiet room, booked without the fuss</h1>
-        <p>See the rooms, prices and guest ratings in one place, then choose your dates.</p>
+        <p>See the rooms, prices, and guest ratings in one place, then choose your dates. From peaceful garden views to effortless check-in, everything is designed to help you slow down and feel at home.</p>
       </div>
       <img class="hero-image" src="https://images.unsplash.com/photo-1669980986101-a93853c9c5d9?auto=format&fit=crop&w=800&q=70" alt="StayEase hotel">
     </div>
 
     <form class="search" action="rooms.html">
-      <p>Find a room</p>
-      Check-in <input type="date">
-      Check-out <input type="date">
-      Guests <select><option>1</option><option>2</option><option>3</option><option>4</option></select>
-      <button class="button">Search rooms</button>
+      <h2>Find a room</h2>
+      <div class="search-fields">
+        <label>Check-in <input type="date"></label>
+        <label>Check-out <input type="date"></label>
+        <label>Guests
+          <select>
+            <option value="1">1 guest</option>
+            <option value="2">2 guests</option>
+            <option value="3">3 guests</option>
+            <option value="4">4 guests</option>
+          </select>
+        </label>
+        <button class="button">Search rooms</button>
+      </div>
     </form>
 
     <h2>Popular rooms</h2>

@@ -1,23 +1,39 @@
+/* ===== Basic page style ===== */
+
+* { 
+    box-sizing: border-box;
+}
 
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
-    color: #17202b;
-    line-height: 1.6;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #101824;
 }
 
-h1, h2, h3 {
-    color: #0b2545;
+h1, h2, h3 { 
+    color: #071b36;
 }
 
-a {
-    color: #1b62b5;
+a { 
+    color: #0d4ea6; 
 }
 
 img {
-    max-width: 100%;
+    max-width: 100%; 
+    height: auto; 
+    display: block; 
 }
 
+button, input, select, textarea { 
+    font: inherit; /*inherited from body*/
+}
+
+/* Visible outline for keyboard (Tab) users */
+a:focus-visible, button:focus-visible {
+    outline: 3px solid #0d4ea6;
+}
+
+/* ===== Top menu ===== */
 
 .header {
     display: flex;
@@ -25,13 +41,13 @@ img {
     align-items: center;
     flex-wrap: wrap;
     padding: 15px 30px;
-    border-bottom: 1px solid #c9d8ea;
+    border-bottom: 2px solid #6f95c4;
 }
 
 .logo {
     font-size: 28px;
     font-weight: bold;
-    color: #0b2545;
+    color: #071b36;
     text-decoration: none;
 }
 
@@ -42,20 +58,30 @@ img {
 
 .menu a {
     margin-left: 18px;
-    color: #17202b;
-    text-decoration: none;
+    padding: 6px 0;
+    color: #101824;
 }
 
-.menu a.button {
-    color: white;
+.menu a:hover, .menu a.active  { 
+    color: #0d4ea6;
 }
 
-.menu-button {
-    display: none;
+.menu a.active  { 
+    font-weight: bold;
+    border-bottom: 2px solid #0d4ea6;
+}
+
+.menu a.button { 
+    color: #fff; 
+    padding: 10px 20px; 
+}
+
+.menu a.button:hover { 
+    color: #53a1c6; 
 }
 
 
-
+/* ===== Page content ===== */
 
 .content {
     max-width: 1000px;
@@ -79,11 +105,57 @@ img {
 }
 
 .search {
-    background: #e8f1fb;
-    padding: 20px;
-    margin-top: 20px;
-    border-radius: 8px;
+    background: white;
+    color: #2268cb;
+    padding: 24px;
+    margin-top: 28px;
+    border-radius: 10px;
+    border : 1px solid bisque;
+    /* x-offset, y-offset, blur, color */
+    box-shadow: 0 8px 20px rgba(7, 27, 54, 0.18);
 }
+
+.search h2 {
+    color: #2268cb;
+    margin: 0 0 16px;
+    font-size: 1.25rem;
+}
+
+.search-fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    align-items: end; /* aligns the button with the bottom of the inputs */
+    gap: 16px;
+}
+
+.search label {
+    display: flex;
+    flex-direction: column; /* puts the label text above its input */
+    gap: 6px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.search input, .search select, .search .button {
+    width: 100%;
+    height: 44px;
+    border-radius: 6px;
+}
+
+.search input, .search select {
+    background: #fff;
+    color: #101824;
+    border: 2px solid #6f95c4;
+    padding: 8px 10px;
+}
+
+.search :focus-visible {
+    outline: 3px solid #2268cb;
+    outline-offset: 2px;
+}
+
+.search .button { font-weight: bold; }
+.search .button:hover { background: #1463cc; } /* stays visible against navy */
 
 .services {
     background: #e8f1fb;
@@ -92,15 +164,18 @@ img {
 }
 
 .map {
-    background: #e8f1fb;
-    height: 150px;
-    line-height: 150px;
+    background: #d6e6f9;
+    color: #071b36;
+    border: 1px dashed #6f95c4;
+    border-radius: 8px;
+    height: 160px;
+    line-height: 160px;
     text-align: center;
-    margin-bottom: 20px;
+    margin-top: 16px;
 }
 
 
-
+/* ===== Room cards and photos ===== */
 
 .cards {
     display: flex;
@@ -110,9 +185,33 @@ img {
 
 .card {
     width: 300px;
-    border-bottom: 3px solid #1b62b5;
-    padding-bottom: 15px;
+    background: #fff;
+    border: 1px solid #c9d8ea;
+    border-radius: 8px;
+    padding: 16px;
 }
+
+.card h3 { margin: 14px 0 8px; }
+.card p { margin: 0 0 10px; }
+.card .price {
+    border-top: 1px solid #e8f1fb;
+    padding-top: 10px;
+    margin: 12px 0 6px;
+}
+.card a:not(.button) { margin-right: 10px; }
+
+.room-detail {
+    background: #fff;
+    border: 1px solid #c9d8ea;
+    border-bottom: 3px solid #0d4ea6;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 28px;
+    scroll-margin-top: 24px; /* space above when jumping from View details */
+}
+
+.room-detail h2 { margin-top: 0; }
+.room-detail img { height: 300px; object-fit: cover; }
 
 .card img {
     width: 100%;
@@ -149,15 +248,51 @@ img {
     border-radius: 8px;
 }
 
-.review {
-    border-bottom: 1px solid #c9d8ea;
+.review-summary {
+    background: #d6e6f9;
+    border-radius: 6px;
+    padding: 12px 16px;
+    font-size: 1rem;
+    margin: 20px 0 24px;
 }
 
+.reviews-layout, .contact-layout, .profile-layout {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
+    align-items: start;
+}
 
+.review, .review-box, .contact-box, .profile-box {
+    background: #fff;
+    border: 1px solid #c9d8ea;
+    border-radius: 8px;
+    padding: 18px 20px;
+}
+
+.review { margin-bottom: 14px; }
+.review p { margin: 0 0 8px; }
+/* First and last <p> styling also applies to new reviews added by addReview() */
+.review p:first-child { color: #0d4ea6; font-weight: bold; }
+.review p:last-child { color: #4a5b70; font-size: 0.9rem; margin-bottom: 0; }
+
+.review-box h2, .contact-box h2, .profile-box h2 { margin-top: 0; }
+.review-box .form, .contact-box .form, .profile-box .form { max-width: none; }
+.review-box input, .review-box select, .review-box textarea,
+.contact-box input, .contact-box textarea, .profile-box input {
+    border: 1px solid #c9d8ea;
+    border-radius: 6px;
+    margin-top: 4px;
+}
+.review-box .button, .contact-box .button, .profile-box .button { margin-top: 14px; }
+
+
+/* ===== Buttons and forms ===== */
 
 .button {
-    background: #1b62b5;
-    color: white;
+    display: inline-block;
+    background: #0d4ea6;
+    color: #fff;
     border: none;
     padding: 10px 20px;
     border-radius: 5px;
@@ -167,7 +302,7 @@ img {
 }
 
 .button:hover {
-    background: #0b2545;
+    background: #071b36;
 }
 
 .form {
@@ -195,44 +330,93 @@ input, select, textarea {
     font-weight: bold;
 }
 
-button{
-    margin-top: 16px;
+
+/* ===== About page ===== */
+
+.about-page h1 {
+    margin: 0 0 12px;
+    font-size: clamp(2rem, 4vw, 2.5rem); /* scales with screen size */
+    line-height: 1.2;
+}
+
+.about-lead {
+    font-size: 1.15rem;
+    max-width: 50ch; /* ch = width of "0"; keeps lines readable */
+}
+
+.about-section {
+    margin-top: 40px;
+    scroll-margin-top: 24px; /* gap when jumping to #partners */
+}
+
+.about-section h2 { margin: 0 0 10px; }
+.about-section p { max-width: 65ch; margin: 0; }
+
+/* Shared responsive grid */
+.about-grid, .partner-list, .credits-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.about-card, .about-box {
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.about-card {
+    border: 1px solid #6f95c4;
+}
+
+.about-box {
+    background: white;
+    border: 1px solid #0d4ea6;
+}
+
+.partner-list, .credits-list {
+    list-style: none;
+    padding: 0;
+    margin: 14px 0 0;
+}
+
+.partner-list li {
+    background: #fff;
+    border: 1px solid #6f95c4;
+    border-radius: 6px;
+    padding: 12px 14px;
+}
+
+.about-credits {
+    border-top: 2px solid #6f95c4;
+    padding-top: 24px;
+}
+
+.credits-list li {
+    padding: 6px 0;
+    border-bottom: 1px solid #6f95c4;
 }
 
 
+/* ===== Footer ===== */
 
 .footer {
-    background: #0b2545;
-    color: white;
-    padding: 20px 30px;
+    background: #071b36;
+    color: #fff;
+    margin-top: 40px;
+    padding: 24px 20px;
 }
 
-.footer a {
-    color: white;
-}
+.footer p { max-width: 960px; margin: 0 auto 8px; }
+.footer p:last-child { margin: 12px auto 0; font-size: 0.9rem; color: #d6e6f9; }
+.footer a { color: #fff; }
+.footer a:focus-visible { outline-color: #fff; }
 
+
+/* ===== Phones and small screens ===== */
 
 @media (max-width: 800px) {
-
-    .menu-button {
-        display: block;
-    }
-
-    .menu {
-        display: none;
-        width: 100%;
-    }
-
-    .menu a {
-        display: block;
-        margin: 10px 0;
-    }
-
-    .hero {
-        flex-direction: column;
-    }
-
-    .hero-image {
-        width: 100%;
-    }
+    .menu { flex-wrap: wrap; width: 100%; gap: 8px 16px; margin-top: 10px; }
+    .menu a { margin-left: 0; }
+    .hero { flex-direction: column; }
+    .hero-image { width: 100%; }
 }

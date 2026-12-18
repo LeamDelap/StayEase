@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,7 +10,6 @@
 
   <div class="header">
     <a class="logo" href="index.html">StayEase</a>
-    <button class="menu-button" onclick="toggleMenu()">Menu</button>
     <div class="menu" id="menu">
     <a href="index.html">Home</a>
     <a href="rooms.html">Rooms</a>
@@ -18,21 +17,35 @@
     <a href="reviews.html">Reviews</a>
     <a href="about.html">About us</a>
     <a href="contact.html">Contact us</a>
-    <a href="login.html">My profile</a>
+    <a href="login.html" aria-current="page">My profile</a>
     <a class="button" href="booking.html">Book now</a>
     </div>
   </div>
 
   <div class="content">
     <h1>My profile</h1>
-    <form class="form">
-      <label>Your name</label>
-      <input type="text" id="loginName">
-      <label>Password</label>
-      <input type="password" id="loginPassword">
-      <button type="button" class="button" onclick="logIn()">Log in</button>
-      <p class="message" id="loginMessage">This is a demo. Type any name and password.</p>
-    </form>
+    <p>Sign in with any name and password to view your sample StayEase guest profile.</p>
+
+    <div class="profile-layout">
+      <div class="profile-box">
+        <h2>Log in</h2>
+        <form class="form">
+          <label for="loginName">Your name</label>
+          <input type="text" id="loginName" placeholder="e.g. Dara">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" placeholder="Any password">
+          <button type="button" class="button" onclick="logIn()">Log in</button>
+          <p class="message" id="loginMessage">This is a demo. Type any name and password.</p>
+        </form>
+      </div>
+
+      <div class="profile-box">
+        <h2>Your demo account</h2>
+        <p>This is a student demo page, so no real account or password is saved. Once you log in, you will see your greeting and booking status.</p>
+        <p><strong>Need a room?</strong> Browse <a href="rooms.html">Rooms</a> or go straight to <a href="booking.html">Book now</a>.</p>
+        <p><strong>Have a question?</strong> Reach out on our <a href="contact.html">Contact us</a> page.</p>
+      </div>
+    </div>
   </div>
 
   <div class="footer">
